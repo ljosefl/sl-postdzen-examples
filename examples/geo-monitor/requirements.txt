@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pydantic
+jwt
+requests
+python-jose[cryptography]
