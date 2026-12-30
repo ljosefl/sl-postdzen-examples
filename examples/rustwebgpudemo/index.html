@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rust WebGPU Demo</title>
+</head>
+<body>
+    <canvas id="canvas" width="800" height="600"></canvas>
+    <script type="module">
+        import init from './pkg/rust_webgpu_demo.js';
+        init('canvas').then(() => {
+            console.log('WebGPU initialized');
+        }).catch(error => {
+            console.error('Failed to initialize WebGPU:', error);
+        });
+    </script>
+</body>
+</html>
