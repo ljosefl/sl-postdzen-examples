@@ -1,0 +1,12 @@
+{
+  "name": "rust-webgpu-demo",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "wasm-pack build --target web",
+    "start": "http-server"
+  },
+  "devDependencies": {
+    "http-server": "^0.12.3",
+    "wasm-pack": "^1.0.0"
+  }
+}
